@@ -20,7 +20,8 @@ targets:
     type: application
     platform: iOS
     sources:
-      - path: ROBZTECHX
+ - path: ROBZTECHX
+type: group
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.robztech.x
