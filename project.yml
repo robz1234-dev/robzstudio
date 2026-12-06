@@ -12,7 +12,6 @@ settings:
     TARGETED_DEVICE_FAMILY: 1
     PRODUCT_BUNDLE_IDENTIFIER: com.robztech.x
     INFOPLIST_KEY_CFBundleDisplayName: ROBZTECH X
-    INFOPLIST_KEY_UILaunchScreen_Generation: YES
     GENERATE_INFOPLIST_FILE: YES
 
 targets:
@@ -20,11 +19,9 @@ targets:
     type: application
     platform: iOS
     sources:
- - path: ROBZTECHX
-type: group
+      - path: ROBZTECHX
+        type: group
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.robztech.x
-        INFOPLIST_KEY_UISupportedInterfaceOrientations:
-          - UIInterfaceOrientationPortrait
         CODE_SIGN_STYLE: Automatic
