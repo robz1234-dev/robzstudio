@@ -473,3 +473,4 @@ struct TerminalView: View {
 #Preview {
     ContentView()
 }
+
